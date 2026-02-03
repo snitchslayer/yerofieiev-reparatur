@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Arbeiten — Yerofieiev Reparatur</title>
+  <meta name="description" content="Vorher/Nachher, Builds, Upgrades — Cases."/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+<header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <strong>Yerofieiev Reparatur</strong>
+          <small>PC Repair • Custom Builds • Upgrades</small>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a data-page="index.html" href="index.html" data-de="Start" data-ru="Главная">Start</a>
+        <a data-page="services.html" href="services.html" data-de="Leistungen" data-ru="Услуги">Leistungen</a>
+        <a data-page="prices.html" href="prices.html" data-de="Preise" data-ru="Цены">Preise</a>
+        <a data-page="work.html" href="work.html" data-de="Arbeiten" data-ru="Работы">Arbeiten</a>
+        <a data-page="faq.html" href="faq.html" data-de="FAQ" data-ru="FAQ">FAQ</a>
+        <a data-page="contact.html" href="contact.html" data-de="Kontakt" data-ru="Контакты">Kontakt</a>
+
+        <div class="lang" role="group" aria-label="Language toggle">
+          <button id="btnDE" class="active" type="button">DE</button>
+          <button id="btnRU" type="button">RU</button>
+        </div>
+
+        <a class="pill" href="https://t.me/yerofieiev_reparatur" target="_blank" rel="noopener">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-de="Telegram" data-ru="Telegram">Telegram</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero reveal">
+      <div class="kicker"><b data-de="Arbeiten" data-ru="Работы">Arbeiten</b><span>•</span>
+        <span data-de="Vorher / Nachher & Cases" data-ru="До/После и кейсы">Cases</span>
+      </div>
+      <h1 class="h1" data-de="Zeig echte Arbeit" data-ru="Покажи реальную работу">Work</h1>
+      <p class="sub"
+         data-de="Klick auf eine Kachel – ein Modal öffnet sich. Später kannst du die Platzhalter durch echte Fotos ersetzen."
+         data-ru="Клик по карточке — открывается модалка. Потом заменишь плейсхолдеры на реальные фото."></p>
+    </section>
+
+    <section class="card reveal">
+      <div class="title"><span data-de="Galerie" data-ru="Галерея">Galerie</span><i>01</i></div>
+      <div class="gallery">
+        <div class="ph" data-ph data-title="Cleaning" data-text="Staub raus, Temperaturen runter."><span data-de="Cleaning" data-ru="Чистка">Cleaning</span></div>
+        <div class="ph" data-ph data-title="Thermal Paste" data-text="Neue Paste + правильный прижим."><span data-de="Thermal Paste" data-ru="Термопаста">Thermal</span></div>
+        <div class="ph" data-ph data-title="No Display Fix" data-text="Kein Bild → диагностика → решение."><span data-de="No Display Fix" data-ru="Нет картинки">No Display</span></div>
+        <div class="ph" data-ph data-title="Upgrade" data-text="SSD/RAM/GPU — только по смыслу."><span data-de="Upgrade" data-ru="Апгрейд">Upgrade</span></div>
+        <div class="ph" data-ph data-title="Custom Build" data-text="Сборка под бюджет + тест стабильности."><span data-de="Custom Build" data-ru="Сборка">Build</span></div>
+        <div class="ph" data-ph data-title="Cable Management" data-text="Чисто внутри — лучше airflow и меньше шума."><span data-de="Cable Management" data-ru="Кабели">Cable</span></div>
+      </div>
+      <div class="hr"></div>
+      <p class="p"
+         data-de="Wenn du mir 6 Fotos gibst, kann ich sie direkt einbauen (img/)."
+         data-ru="Если дашь 6 фото, я вставлю их прямо в сайт (img/)."></p>
+    </section>
+
+    <section class="card reveal">
+      <div class="title"><span data-de="Mini-Cases" data-ru="Мини-кейсы">Cases</span><i>02</i></div>
+      <ul class="list">
+        <li class="li"><div class="badge">A</div><div>
+          <b data-de="PC startet nicht" data-ru="ПК не стартует">PC startet nicht</b><br>
+          <span class="p" data-de="PSU/RAM/Board Check → Ursache → Fix → Test."
+                data-ru="Проверка БП/ОЗУ/платы → причина → исправил → тест."></span>
+        </div></li>
+        <li class="li"><div class="badge">B</div><div>
+          <b data-de="Überhitzung" data-ru="Перегрев">Überhitzung</b><br>
+          <span class="p" data-de="Reinigung + Paste + Airflow → Temps runter."
+                data-ru="Чистка + паста + airflow → температуры вниз."></span>
+        </div></li>
+        <li class="li"><div class="badge">C</div><div>
+          <b data-de="Budget Build" data-ru="Сборка под бюджет">Budget Build</b><br>
+          <span class="p" data-de="Teileliste → Assembly → Treiber → Stabilitätstest."
+                data-ru="Список → сборка → драйвера → тест стабильности."></span>
+        </div></li>
+      </ul>
+      <div class="hr"></div>
+      <a class="btn primary" href="contact.html" data-de="→ Anfrage erstellen" data-ru="→ Создать заявку">→ Anfrage erstellen</a>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> Yerofieiev Reparatur</span>
+      <span data-de="Klick auf Kachel → Modal" data-ru="Клик по карточке → модалка">Modal</span>
+    </footer>
+  </main>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-top">
+        <b id="modalTitle">Work</b>
+        <button class="xbtn" id="modalClose" type="button">X</button>
+      </div>
+      <div class="modal-img" aria-hidden="true"></div>
+      <div class="modal-body" id="modalText"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

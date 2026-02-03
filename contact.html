@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Kontakt — Yerofieiev Reparatur</title>
+  <meta name="description" content="Kontakt: Telegram @yerofieiev_reparatur. Anfrage-Generator DE/RU + Schätzung."/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+<header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <strong>Yerofieiev Reparatur</strong>
+          <small>PC Repair • Custom Builds • Upgrades</small>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a data-page="index.html" href="index.html" data-de="Start" data-ru="Главная">Start</a>
+        <a data-page="services.html" href="services.html" data-de="Leistungen" data-ru="Услуги">Leistungen</a>
+        <a data-page="prices.html" href="prices.html" data-de="Preise" data-ru="Цены">Preise</a>
+        <a data-page="work.html" href="work.html" data-de="Arbeiten" data-ru="Работы">Arbeiten</a>
+        <a data-page="faq.html" href="faq.html" data-de="FAQ" data-ru="FAQ">FAQ</a>
+        <a data-page="contact.html" href="contact.html" data-de="Kontakt" data-ru="Контакты">Kontakt</a>
+
+        <div class="lang" role="group" aria-label="Language toggle">
+          <button id="btnDE" class="active" type="button">DE</button>
+          <button id="btnRU" type="button">RU</button>
+        </div>
+
+        <a class="pill" href="https://t.me/yerofieiev_reparatur" target="_blank" rel="noopener">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-de="Telegram" data-ru="Telegram">Telegram</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero reveal">
+      <div class="kicker"><b data-de="Kontakt" data-ru="Контакты">Kontakt</b><span>•</span>
+        <span data-de="Anfrage in 60 Sekunden" data-ru="Заявка за 60 секунд">Anfrage</span>
+      </div>
+      <h1 class="h1" data-de="Erstelle eine Anfrage (DE/RU)" data-ru="Создай заявку (DE/RU)">Kontakt</h1>
+      <p class="sub"
+         data-de="Kurz ausfüllen → Text wird generiert. Copy → Telegram. (Beim Öffnen von Telegram wird der Text automatisch kopiert.)"
+         data-ru="Заполни коротко → текст генерируется. Copy → Telegram. (При открытии Telegram текст копируется автоматически.)"></p>
+    </section>
+
+    <section class="grid">
+      <div class="card reveal">
+        <div class="title"><span data-de="Formular" data-ru="Форма">Form</span><i>01</i></div>
+        <form id="reqForm" style="display:grid; gap:10px">
+          <input class="field" name="name" required data-de-ph="Name" data-ru-ph="Имя" placeholder="Name"/>
+          <input class="field" name="city" data-de-ph="Ort (z.B. Bochum)" data-ru-ph="Город (например Bochum)" placeholder="Ort"/>
+          <select class="field" name="type">
+            <option value="diagnose" data-de="Diagnose" data-ru="Диагностика">Diagnose</option>
+            <option value="no_power" data-de="Kein Start" data-ru="Не включается">Kein Start</option>
+            <option value="no_display" data-de="Kein Bild" data-ru="Нет изображения">Kein Bild</option>
+            <option value="overheat" data-de="Überhitzung / laut" data-ru="Перегрев / шумит">Überhitzung</option>
+            <option value="upgrade" data-de="Upgrade" data-ru="Апгрейд">Upgrade</option>
+            <option value="build" data-de="PC Build" data-ru="Сборка ПК">Build</option>
+            <option value="clean" data-de="Reinigung" data-ru="Чистка">Reinigung</option>
+            <option value="software" data-de="Software / Windows" data-ru="Софт / Windows">Software</option>
+          </select>
+
+          <input class="field" name="typeLabel" data-de-ph="Kurz: wofür genau? (optional)" data-ru-ph="Коротко: что именно? (необязательно)" placeholder="optional"/>
+          <textarea class="field" name="symptoms" rows="4" data-de-ph="Symptome / was passiert?" data-ru-ph="Симптомы / что происходит?" placeholder="Symptome"></textarea>
+          <input class="field" name="parts" data-de-ph="Hardware (CPU/GPU/RAM/Board) optional" data-ru-ph="Железо (CPU/GPU/RAM/плата) необязательно" placeholder="Hardware"/>
+          <input class="field" name="budget" inputmode="numeric" data-de-ph="Budget in € (optional)" data-ru-ph="Бюджет в € (необязательно)" placeholder="Budget"/>
+          <select class="field" name="urgency">
+            <option value="" data-de="—" data-ru="—">—</option>
+            <option value="heute" data-de="heute" data-ru="сегодня">heute</option>
+            <option value="diese Woche" data-de="diese Woche" data-ru="на этой неделе">diese Woche</option>
+            <option value="egal" data-de="egal" data-ru="не срочно">egal</option>
+          </select>
+
+          <div class="note" id="estOut">Schätzung: —</div>
+          <div class="note" data-de="Tipp: Je genauer Symptome/Hardware, desto schneller die Antwort." data-ru="Совет: чем точнее симптомы/железо, тем быстрее ответ.">
+            Tipp
+          </div>
+        </form>
+      </div>
+
+      <div class="card reveal">
+        <div class="title"><span data-de="Text" data-ru="Текст">Text</span><i>02</i></div>
+        <p class="p"
+           data-de="Dieser Text ist fertig für Telegram. Copy → Telegram öffnen → einfügen → senden."
+           data-ru="Этот текст готов для Telegram. Copy → открыть Telegram → вставить → отправить."></p>
+
+        <textarea id="msgOut" class="field" rows="12" readonly></textarea>
+
+        <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:10px">
+          <button class="btn" id="copyBtn" type="button">Text kopieren</button>
+          <button class="btn primary" id="tgBtn" type="button">→ Telegram öffnen</button>
+        </div>
+
+        <div class="hr"></div>
+        <div class="p"><b>Telegram:</b> @yerofieiev_reparatur<br>
+          <span class="note" data-de="Button „Telegram öffnen“ kopiert Text automatisch."
+                data-ru="Кнопка «Открыть Telegram» копирует текст автоматически.">note</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> Yerofieiev Reparatur</span>
+      <span data-de="Bochum / NRW" data-ru="Bochum / NRW">Bochum / NRW</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
